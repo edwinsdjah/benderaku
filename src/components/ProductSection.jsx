@@ -3,55 +3,67 @@ import ProductCard from './ProductCard';
 import Modal from './Modal';
 import './ProductSection.css';
 
+import imgGaruda from '../assets/abutai_garuda.JPG';
+import imgBunga from '../assets/abutai_bunga.JPG';
+import imgKaret from '../assets/abutai_karet.JPG';
+import imgKipas from '../assets/abutai_kipas.JPG';
+import imgMarboro from '../assets/abutai_marboro.JPG';
+import imgRantai from '../assets/abutai_rantai.JPG';
+import imgBandana from '../assets/bandana.JPG';
+import imgUmbulBelang from '../assets/umbul_belang.JPG';
+import imgUmbulKuda from '../assets/umbul_kuda_laut.JPG';
+import imgUmbulWarna from '../assets/umbul_warna.JPG';
+import imgBendera from '../assets/bendera.JPG';
+
 const products = [
   {
     id: 'garuda',
     name: 'Bendera Abutai Garuda',
     description: 'Sablon cerah, bahan ringan berkibar sempurna.',
     spec: 'Bahan: Kain Abutai (Polyester). Ukuran: 90x60cm, 120x80cm. Keunggulan: Ringan, mudah melambai saat angin kecil, warna standar.',
-    src: '/src/assets/abutai_garuda.JPG',
+    src: imgGaruda,
   },
   {
     id: 'bunga',
     name: 'Bendera Abutai Bunga',
     description: 'Sablon cerah, bahan ringan berkibar sempurna.',
     spec: 'Bahan: Kain Abutai (Polyester). Ukuran: 90x60cm, 120x80cm. Keunggulan: Ringan, mudah melambai saat angin kecil, warna standar.',
-    src: '/src/assets/abutai_bunga.JPG',
+    src: imgBunga,
   },
   {
     id: 'karet',
     name: 'Bendera Abutai karet',
     description: 'Sablon cerah, bahan ringan berkibar sempurna.',
     spec: 'Bahan: Kain Abutai (Polyester). Ukuran: 90x60cm, 120x80cm. Keunggulan: Ringan, mudah melambai saat angin kecil, warna standar.',
-    src: '/src/assets/abutai_karet.JPG',
+    src: imgKaret,
   },
   {
     id: 'kipas',
     name: 'Bendera Abutai kipas',
     description: 'Sablon cerah, bahan ringan berkibar sempurna.',
     spec: 'Bahan: Kain Abutai (Polyester). Ukuran: 90x60cm, 120x80cm. Keunggulan: Ringan, mudah melambai saat angin kecil, warna standar.',
-    src: '/src/assets/abutai_kipas.JPG',
+    src: imgKipas,
   },
   {
     id: 'marboro',
     name: 'Bendera Abutai marboro',
     description: 'Sablon cerah, bahan ringan berkibar sempurna.',
     spec: 'Bahan: Kain Abutai (Polyester). Ukuran: 90x60cm, 120x80cm. Keunggulan: Ringan, mudah melambai saat angin kecil, warna standar.',
-    src: '/src/assets/abutai_marboro.JPG',
+    src: imgMarboro,
   },
   {
     id: 'rantai',
     name: 'Bendera Abutai rantai',
     description: 'Sablon cerah, bahan ringan berkibar sempurna.',
     spec: 'Bahan: Kain Abutai (Polyester). Ukuran: 90x60cm, 120x80cm. Keunggulan: Ringan, mudah melambai saat angin kecil, warna standar.',
-    src: '/src/assets/abutai_rantai.JPG',
+    src: imgRantai,
   },
   {
     id: 'bandana',
     name: 'Bandana',
     description: 'Topi untuk acara resmi atau peringatan kemerdekaan.',
     spec: 'Bahan: Kain Satin / Abutai. Ukuran: Panjang 3 - 5 meter. Keunggulan: Tegak elegan, jahitan rapi, tersedia berbagai model.',
-    src: '/src/assets/bandana.JPG',
+    src: imgBandana,
   },
   {
     id: 'umbul',
@@ -59,7 +71,7 @@ const products = [
     description:
       'Bentuk memanjang vertikal, cocok untuk acara resmi atau peringatan kemerdekaan.',
     spec: 'Bahan: Kain Satin / Abutai. Ukuran: Panjang 3 - 5 meter. Keunggulan: Tegak elegan, jahitan rapi, tersedia berbagai model.',
-    src: '/src/assets/umbul_belang.JPG',
+    src: imgUmbulBelang,
   },
   {
     id: 'umbulkuda',
@@ -67,7 +79,7 @@ const products = [
     description:
       'Bentuk memanjang vertikal, cocok untuk acara resmi atau peringatan kemerdekaan.',
     spec: 'Bahan: Kain Satin / Abutai. Ukuran: Panjang 3 - 5 meter. Keunggulan: Tegak elegan, jahitan rapi, tersedia berbagai model.',
-    src: '/src/assets/umbul_kuda_laut.JPG',
+    src: imgUmbulKuda,
   },
   {
     id: 'umbulwarna',
@@ -75,7 +87,7 @@ const products = [
     description:
       'Bentuk memanjang vertikal, cocok untuk acara resmi atau peringatan kemerdekaan.',
     spec: 'Bahan: Kain Satin / Abutai. Ukuran: Panjang 3 - 5 meter. Keunggulan: Tegak elegan, jahitan rapi, tersedia berbagai model.',
-    src: '/src/assets/umbul_warna.JPG',
+    src: imgUmbulWarna,
   },
   {
     id: 'kotak',
@@ -83,7 +95,7 @@ const products = [
     description:
       'Bendera standar lapangan atau kantor dengan ketahanan tinggi.',
     spec: 'Bahan: American Drill / Satin. Ukuran: 150x100cm, 200x120cm. Keunggulan: Awet, tebal, tidak mudah robek, cocok untuk outdoor ekstrim.',
-    src: '/src/assets/bendera.JPG',
+    src: imgBendera,
   },
 ];
 
